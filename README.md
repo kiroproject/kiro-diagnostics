@@ -1,7 +1,7 @@
 # KIRO Diagnostics — диагностика пользователя для Remnawave Minishop
 
 > [!TIP]
-> **Плагин работает в [MARMELAD VPN](https://app.kiroproject.online/?campaign=gh_diag&utm_source=github&utm_medium=readme&utm_campaign=kiro-diagnostics).** Посмотрите сам сервис в Telegram-боте [@marmeladki_app_bot](https://t.me/marmeladki_app_bot?start=gh_diag).
+> **Плагин работает в [kirovpn](https://app.kiroproject.online/?campaign=gh_diag&utm_source=github&utm_medium=readme&utm_campaign=kiro-diagnostics).** Посмотрите сам сервис в Telegram-боте [@kirovpnapp](https://t.me/kirovpnapp?start=gh_diag).
 
 [![KIRO Diagnostics](docs/cover.webp)](docs/cover.webp)
 
@@ -10,8 +10,8 @@
 Версия **1.0.1** · публикатор `kiroproject` · Minishop **3.8.0 и новее** (Plugin API v1, проверено на 3.8.0 и 3.8.1)
 
 <p align="center">
-  <a href="https://t.me/marmeladki_app_bot?start=gh_diag">
-    <img src="docs/marmelad-banner.gif" alt="MARMELAD VPN: Telegram-бот и мини-приложение" width="100%">
+  <a href="https://t.me/kirovpnapp?start=gh_diag">
+    <img src="docs/marmelad-banner.gif" alt="kirovpn: Telegram-бот и мини-приложение" width="100%">
   </a>
 </p>
 
